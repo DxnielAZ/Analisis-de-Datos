@@ -1,6 +1,5 @@
 # Riwi Asistencia
 
-Evidencias de Análisis de Datos del Trayecto 2, semanas 1 y 2. El ejercicio usa registros ficticios de asistencia.
 
 ## Semana 1 · Google Sheets
 
