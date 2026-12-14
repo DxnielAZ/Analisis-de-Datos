@@ -20,7 +20,8 @@ Evidencias de Análisis de Datos del Trayecto 2, semanas 1 y 2. El ejercicio usa
 
 ## Evidencias en Moodle
 
-- [Semana 1 · Base de datos](https://moodle.riwi.io/mod/assign/view.php?id=7914). Ya consta el envío de `Riwi_Asistencia_BD_Equipo.xlsx`.
-- [Semana 2 · Dashboard](https://moodle.riwi.io/mod/assign/view.php?id=7915). Ya consta el envío de `Riwi_Asistencia_Dashboard.pdf`.
+- [Semana 1 · Base de datos](https://moodle.riwi.io/mod/assign/view.php?id=7914). envío de `Riwi_Asistencia_BD_Equipo.xlsx`.
+- [Semana 2 · Dashboard](https://moodle.riwi.io/mod/assign/view.php?id=7915). envío de `Riwi_Asistencia_Dashboard.pdf`.
 
-El acceso al informe en línea está restringido. El evaluador puede consultar las copias ya enviadas en Moodle. La apertura de los enlaces de Google depende de los permisos de la cuenta que los consulte.
+Angelo puedes mirar los archivos en moodle, si los quieres mediante google me toca habilitar permisos
+
